@@ -20,4 +20,6 @@ python3 -m http.server 8080
 
 Static hosting only (Vercel, Netlify, GitHub Pages, S3 — anything that serves plain files). No build command needed; the publish directory is the repo root.
 
-One thing to update before this goes live: the "Download on the App Store" link in the download section currently points to a placeholder URL and needs the real App Store link once one exists.
+The public release-preparation version uses “Coming soon” instead of a nonworking App Store link. Rise's App Store Connect ID is `6825177430`, but its listing is not yet public. Enable a real download link only after the listing is live; do not promise a free trial unless the available StoreKit offer actually includes one.
+
+The privacy/terms/support pages reflect the matching release-hardening implementation in the app repository. Publish them together with the corresponding app/backend rollout: the privacy policy's private-avatar and consent descriptions assume those reviewed changes are active. Review the actual provider and account configuration before publishing. This local preparation does not deploy the website or change DNS.

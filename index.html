@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Rise</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="/mascot/logo-mark.png">
@@ -295,7 +296,6 @@
     border-radius:14px; padding:11px 20px 11px 18px; border:1px solid rgba(255,255,255,0.25);
     transition:transform .15s ease, background .15s ease;
   }
-  .store-badge:hover{ transform:translateY(-1px); background:#161616; }
   .store-badge span{ display:flex; flex-direction:column; line-height:1.15; font-family:'Manrope',sans-serif; font-weight:700; font-size:1.02rem; text-align:left; }
   .store-badge em{ font-style:normal; font-weight:500; font-size:0.66rem; text-transform:uppercase; letter-spacing:0.04em; opacity:0.85; }
   .notify-hint{ font-size:0.78rem; color:rgba(255,255,255,0.75); margin-top:16px; }
@@ -331,7 +331,7 @@
       <a href="/contact">Contact</a>
     </nav>
     <div class="nav-right">
-      <a href="#download" class="btn btn-primary btn-sm">Download</a>
+      <a href="#download" class="btn btn-primary btn-sm">Coming soon</a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-panel" aria-label="Toggle menu">
         <span></span>
       </button>
@@ -353,11 +353,11 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="pill"><span class="pill-dot"></span>Now on iOS</span>
+        <span class="pill"><span class="pill-dot"></span>Coming soon on iOS</span>
         <h1>The alarm your phone<br><em>can't talk you out of.</em></h1>
         <p class="lead">Rise rings through Silent Mode and every Focus, makes you prove you're actually awake, then locks the apps that would've eaten your morning. Built for the chronic snoozer who's done lying to themselves.</p>
         <div class="hero-ctas">
-          <a href="#download" class="btn btn-primary">Download on the App Store</a>
+          <a href="#download" class="btn btn-primary">Coming soon on the App Store</a>
           <a href="#feelings" class="btn btn-ghost">See how it works</a>
         </div>
       </div>
@@ -483,8 +483,8 @@
   <section id="tasks" style="background:var(--surface);">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="pill"><span class="pill-dot"></span>No slide-to-dismiss</span>
-        <h2>No button. No slide-to-dismiss. Prove it.</h2>
+        <span class="pill"><span class="pill-dot"></span>Wake-up tasks</span>
+        <h2>A task that helps you prove you're awake.</h2>
         <p>Every task needs your eyes open and your brain on — scan something across the room, do the math, say the phrase back, catch the mascot before it runs off.</p>
       </div>
 
@@ -634,7 +634,7 @@
           <summary>What happens if I force-quit the app?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
-          <div class="faq-body">The alarm still rings. It's scheduled at the OS level, not something Rise's own process has to stay alive for in the background.</div>
+          <div class="faq-body">Rise schedules its system alarms through AlarmKit, so a scheduled alarm does not rely on the app staying open. Device power, permissions, and iOS behavior still matter. Test your setup before relying on it.</div>
         </details>
         <details class="faq-item">
           <summary>Can I still snooze?
@@ -646,7 +646,7 @@
           <summary>Is the app locking a real block, or just a screen I can swipe past?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
-          <div class="faq-body">It's built on Apple's actual Screen Time / Family Controls APIs — the same system parental controls use. There's no in-app way around it; the only way out is finishing your checklist or waiting out the timer.</div>
+          <div class="faq-body">It uses Apple's Screen Time / Family Controls APIs. You choose which apps to restrict and whether a morning lock ends with your checklist or a timer. You can change your choices in Rise or revoke authorization in iOS Settings.</div>
         </details>
         <details class="faq-item">
           <summary>What platforms is Rise on?
@@ -658,7 +658,7 @@
           <summary>What do I need to get started?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
-          <div class="faq-body">An iPhone on iOS 26 or later. Download Rise, allow the alarm and Screen Time permissions when it asks, and set your first alarm — that's the whole setup.</div>
+          <div class="faq-body">Rise requires an iPhone on iOS 26.1 or later. Once it is available, allow AlarmKit, set your first alarm, and choose whether to enable optional Screen Time app restrictions.</div>
         </details>
       </div>
     </div>
@@ -668,18 +668,17 @@
   <section>
     <div class="wrap">
       <div id="download" class="notify reveal">
-        <h2>Get Rise on your iPhone.</h2>
-        <p>One plan, everything included, 15-day free trial. Requires iOS 26 or later.</p>
+        <h2>Rise is coming to your iPhone.</h2>
+        <p>Monthly and yearly plans will be available at launch. Requires iOS 26.1 or later.</p>
         <div class="store-row">
-          <a class="store-badge" href="https://apps.apple.com/app/rise" aria-label="Download Rise on the App Store">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.462 2.11-1.24 2.86-.85.82-2.09 1.45-3.1 1.36-.13-1.09.47-2.24 1.2-2.95.83-.8 2.24-1.4 3.14-1.27ZM20.1 17.2c-.5 1.15-1.09 2.28-1.97 3.32-.83.98-1.7 1.95-3.03 1.98-1.28.03-1.7-.76-3.17-.76-1.48 0-1.94.74-3.15.79-1.29.05-2.27-1.07-3.11-2.04C3.94 18.5 2.8 15.28 3.6 12.55c.5-1.71 1.66-3.24 3.33-3.9 1.4-.55 2.83-.43 4.07.29 1.09.63 1.9.63 2.98-.02 1.43-.85 3.24-.9 4.7-.06 1.34.78 2.18 1.98 2.62 3.36-1.65.81-2.64 2.47-2.2 4.98Z"/></svg>
+          <div class="store-badge">
             <span>
-              <em>Download on the</em>
-              App Store
+              <em>On the App Store</em>
+              Coming soon
             </span>
-          </a>
+          </div>
         </div>
-        <p class="notify-hint">Or search "Rise" on the App Store from your iPhone.</p>
+        <p class="notify-hint">The download link will be shared here when Rise is available.</p>
       </div>
     </div>
   </section>
@@ -701,7 +700,7 @@
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
       </nav>
-      <a href="#download" class="btn btn-ghost btn-sm">Download</a>
+      <a href="#download" class="btn btn-ghost btn-sm">Coming soon</a>
     </div>
     <p class="foot-copy">© <span id="year"></span> Rise. Built for people who've promised themselves "just five more minutes" one too many times.</p>
   </div>

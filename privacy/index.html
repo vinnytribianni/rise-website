@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Rise Privacy Policy</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="/mascot/logo-mark.png">
@@ -124,135 +125,64 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <div class="wrap">
     <div class="doc-header">
       <h1>Privacy Policy</h1>
-      <p>Last updated September 23, 2026</p>
+      <p>Last updated October 21, 2026</p>
     </div>
 
     <section>
-      <p>
-        Rise is a wake-up alarm app. This page explains what information Rise collects, why, and who
-        it's shared with. If anything here is unclear, <a href="/contact">get in touch</a> —
-        happy to explain in plain terms.
-      </p>
+      <p>Rise helps you build a wake-up and wind-down routine. This policy explains how the Rise app handles information, including information processed by the providers that operate its features. Contact the developer through <a href="/contact">Rise Support</a> or <a href="mailto:support@rise-alarm.app">support@rise-alarm.app</a> with privacy questions or requests.</p>
     </section>
 
     <section>
-      <h2>Account information</h2>
-      <p>
-        Creating a Rise account requires an email address and password, handled by our backend
-        provider, Supabase. We also store the display name and profile photo you choose to add.
-      </p>
+      <h2>Account and profile information</h2><p>Rise uses Supabase to authenticate your account and store your app data. Email accounts use your email address and password. If you choose Sign in with Apple or Google, those providers authenticate you and supply the account identifier and profile details you authorize, such as your name and email address. Rise does not receive your Apple or Google password. We store your account identifier and the name, avatar, or profile photo you choose to provide.</p>
     </section>
 
     <section>
-      <h2>Alarms, checklists, and streak history</h2>
-      <p>
-        Rise stores the alarms, wake-up tasks, checklists, and wind-down settings you create, along
-        with a history of when you woke up on time, so it can show your streak. This data is tied to
-        your account and is never sold or shared with advertisers — Rise has no advertising or
-        analytics tracking of any kind.
-      </p>
+      <h2>Your routines and app content</h2><p>Rise stores your alarms, task choices, checklists, settings, quiz answers, and wake-up history so you can use the app across sessions and see your progress. This information is associated with your account. It may include your intended wake and sleep times, answers about snoozing and scrolling, and apps you identify as distracting. These are your answers and settings, rather than a record of everything you do on your phone.</p>
     </section>
 
     <section>
-      <h2>Camera &amp; wake-up task photos</h2>
-      <p>
-        Some wake-up tasks (making your bed, scanning an item, a stretch or exercise) ask for a
-        photo to confirm you actually did it. That photo is sent, at the moment you take it, to
-        Anthropic's Claude AI to check whether it plausibly matches the task — for example, whether
-        a bed looks made. Rise does not store these photos after that check; they exist only for the
-        few seconds it takes to verify them, and are not retained by Rise's servers or shared for any
-        other purpose.
-      </p>
+      <h2>Optional AI photo checks</h2><p>Some wake-up tasks can use a photo to check whether the task appears complete. Before sending a photo, Rise explains this processing and asks for your permission. If you agree, the photo you take and the task description pass through Rise's Supabase backend to Anthropic's Claude API for analysis. AI checks can be inaccurate. You can decline or withdraw this permission in Settings and use a typing challenge instead.</p><p>Rise does not save task-verification photos in its account photo storage. Temporary photo files may exist in your device's cache. Anthropic's standard API policy generally deletes inputs and outputs within 30 days; longer retention can apply under its safety, legal, or other stated exceptions. Do not assume zero retention. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's API retention policy</a> and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. Avoid photographing private documents, bystanders, or anything unnecessary for the task.</p>
     </section>
 
     <section>
-      <h2>Microphone &amp; speech</h2>
-      <p>
-        A few wake-up tasks ask you to read a sentence aloud. That's checked using your device's own
-        on-device speech recognition (Apple's Speech framework) — Rise does not receive, transmit, or
-        store the audio or transcript itself.
-      </p>
+      <h2>Profile photos</h2><p>A profile photo you choose is uploaded to private Supabase storage and linked to your account. Rise uses temporary signed links to display it. Do not share those links: someone with an unexpired link may be able to view that image. Profile photos are separate from optional AI task photos.</p>
     </section>
 
     <section>
-      <h2>Motion &amp; step data</h2>
-      <p>
-        Some wake-up tasks use your device's motion sensor or step counter (for a "shake your phone"
-        or "take some steps" task). This data is read live from the device to check task completion
-        and is not stored or transmitted anywhere.
-      </p>
+      <h2>Speech, camera, and motion permissions</h2><p>Speech tasks require on-device recognition. Rise does not send the speech recording or transcript to its backend. If on-device recognition is unavailable, you can use another task. Motion and step checks use the phone's sensors to check task completion locally; Rise does not upload raw motion or step-counter readings. Camera and photo access are requested for the features you choose. You can change these permissions in iOS Settings.</p>
     </section>
 
     <section>
-      <h2>App locking (Screen Time)</h2>
-      <p>
-        If you turn on Rise's app-locking feature, it uses Apple's Screen Time (Family Controls) API
-        to restrict apps you choose until your morning checklist is done. Apple's framework
-        deliberately never reveals to Rise (or any app) which specific apps you selected — Rise only
-        receives an opaque, private reference it can use to apply or lift the restriction. Rise never
-        sees your app usage history.
-      </p>
+      <h2>Screen Time and alarms</h2><p>If you enable app restrictions, Rise uses Apple's Family Controls and Screen Time interfaces with your authorization. Apple provides protected selection tokens to apply the restrictions; these tokens may be saved with your Rise settings. The tokens do not give Rise's servers a readable list of the apps you selected. Quiz answers where you name distracting apps are separate from those protected selections.</p><p>AlarmKit and local notifications schedule alarms on your device. Your alarm settings may also be saved in your account. iOS controls alarm authorization, system alerts, and notification behavior. You can revoke permissions in iOS Settings.</p>
     </section>
 
     <section>
-      <h2>Alarms &amp; notifications</h2>
-      <p>
-        Rise uses Apple's AlarmKit and local notifications to ring your alarms, including while your
-        phone is locked or the app is closed. This runs on your device through Apple's own systems
-        and doesn't involve sending your alarm schedule anywhere outside your account's normal
-        backup with our backend provider.
-      </p>
+      <h2>Subscriptions and purchases</h2><p>Apple handles App Store billing and payment-card information. Rise uses RevenueCat to verify receipts, restore purchases, and determine access to paid features. RevenueCat receives your Rise account ID, purchase and subscription information, and technical information needed to operate its SDK, such as app and operating-system versions. Your account ID is associated with your Rise account, so this purchase information is not anonymous. RevenueCat also provides subscription history and reporting. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
     </section>
 
     <section>
-      <h2>Subscriptions &amp; payment</h2>
-      <p>
-        Rise subscriptions are billed entirely through Apple's App Store. Rise never sees or stores
-        your payment card details — that's handled by Apple. We use RevenueCat to keep track of
-        whether your subscription is active, which only receives your anonymous subscriber ID and
-        purchase status, not your payment information.
-      </p>
+      <h2>Basic usage information</h2><p>After sign-in, Rise records a small set of events to understand whether onboarding and purchases work: viewing the paywall, completing onboarding, and starting a subscription or trial when applicable. These records include your account ID, event name, and time. They do not include the text of your checklists or a persistent installation-tracking ID. We use these records for basic service analytics, not advertising.</p><p>Apple, Supabase, and the other providers may also process ordinary connection, security, transaction, or operational logs when providing their services. If you contact support, we receive the message, your email address, and any information you choose to include.</p>
     </section>
 
     <section>
-      <h2>Who Rise shares data with</h2>
-      <ul>
-        <li><strong>Supabase</strong> — hosts your account, alarms, and app data</li>
-        <li><strong>Anthropic</strong> — verifies wake-up task photos (see above); doesn't retain them</li>
-        <li><strong>Apple</strong> — App Store payments, AlarmKit, Screen Time, on-device speech recognition</li>
-        <li><strong>RevenueCat</strong> — subscription status tracking</li>
-      </ul>
-      <p>Rise does not sell your data, and does not use any advertising or cross-app tracking SDKs.</p>
+      <h2>Who processes information</h2><ul><li><strong>Supabase:</strong> account authentication, app data, private profile-photo storage, and backend processing.</li><li><strong>Apple:</strong> optional sign-in, App Store payments, and device features such as alarms, speech recognition, and app restrictions.</li><li><strong>Google:</strong> account authentication when you choose Google sign-in.</li><li><strong>RevenueCat:</strong> purchase validation, entitlement status, restoration, and subscription reporting.</li><li><strong>Anthropic:</strong> the optional photo checks described above.</li></ul><p>We do not sell your personal information or use advertising SDKs to track you across other companies' apps or websites. Information may also be disclosed when required by law or when necessary to investigate abuse, protect security, or establish or defend legal rights.</p>
     </section>
 
     <section>
-      <h2>Deleting your data</h2>
-      <p>
-        You can permanently delete your account and everything tied to it — alarms, checklists,
-        streak history, photos — at any time from Settings → Delete account inside the app. This
-        can't be undone.
-      </p>
+      <h2>Retention, deletion, and choices</h2><p>We keep account data while it is needed to provide your account and app features. You can edit your profile and routines in the app, revoke device permissions in iOS Settings, and withdraw optional AI-photo consent in Rise Settings.</p><p>You can request account deletion in <strong>Rise → Settings → Delete account</strong>. This removes your account and associated active app records through the deletion process. Deleting your account does not cancel an Apple subscription: cancel it separately in <a href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>. Payment providers may keep transaction records under their own requirements. Restricted backup, security, and legal records may remain for a limited period where necessary or required; deleting an account cannot instantly erase copies already held by an independent provider.</p><p>Depending on where you live, you may have rights to access, correct, delete, export, restrict, or object to processing of your information, and to withdraw consent or complain to a privacy regulator. Contact <a href="mailto:support@rise-alarm.app?subject=Rise%20privacy%20request">Rise's developer</a> to make a request. We may need to verify the account belongs to you. Withdrawing consent does not affect processing that already occurred lawfully.</p>
     </section>
 
     <section>
-      <h2>Children</h2>
-      <p>Rise is not directed at children under 13, and we don't knowingly collect data from them.</p>
+      <h2>Security and international processing</h2><p>Rise uses encrypted network connections, account authentication, and access controls to help protect your data. No system can guarantee absolute security. Our providers may process data in countries other than where you live under their applicable contractual and privacy safeguards. Do not send passwords, verification codes, or sensitive documents to support.</p><p>Where a legal basis is required, processing is based on providing the service you request, your consent for optional features where appropriate, legal obligations, and legitimate interests such as keeping the service secure and understanding basic service use, subject to your rights.</p>
     </section>
 
     <section>
-      <h2>Changes to this policy</h2>
-      <p>
-        If this policy changes in a meaningful way, we'll update the date at the top of this page.
-      </p>
+      <h2>Children and changes</h2><p>Rise is not directed at children under 13, and we do not knowingly collect information from them. Contact us if you believe a child has provided personal information improperly. We will update this policy when our practices change and update the date above; material changes will be communicated when required.</p>
     </section>
-
-    <div class="callout">
-      <p>Questions about any of this? <a href="/contact">Reach out</a> — every message goes straight to the person who builds Rise.</p>
-    </div>
   </div>
 </main>
 

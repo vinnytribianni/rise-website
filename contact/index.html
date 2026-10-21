@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Rise Support</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="/mascot/logo-mark.png">
@@ -166,6 +167,12 @@
 
   a:focus-visible, button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; border-radius:8px; }
 
+  .support-details{ max-width:760px; }
+  .support-topic + .support-topic{ margin-top:28px; }
+  .support-topic h2{ font-size:1.15rem; margin-bottom:10px; }
+  .support-topic p{ color:var(--text-soft); font-size:0.95rem; line-height:1.65; }
+  .support-topic a{ color:var(--accent-dark); font-weight:700; }
+
   /* ---------- footer ---------- */
   footer{ padding-block:44px; border-top:1px solid var(--border); }
   .foot-grid{ display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:space-between; }
@@ -193,7 +200,7 @@
       <a href="/contact" class="current">Contact</a>
     </nav>
     <div class="nav-right">
-      <a href="/" class="btn btn-primary btn-sm">Download</a>
+      <a href="/" class="btn btn-primary btn-sm">Coming soon</a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-panel" aria-label="Toggle menu">
         <span></span>
       </button>
@@ -215,20 +222,20 @@
     <div class="wrap">
       <span class="pill reveal"><span class="pill-dot"></span>Support</span>
       <h1 class="reveal">Stuck on something? <em>Tell us.</em></h1>
-      <p class="reveal">Real inbox, no ticket queue — every message goes straight to the person who builds Rise.</p>
+      <p class="reveal">Email support@rise-alarm.app for help with Rise. Please keep passwords, verification codes, and private photos out of support messages.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="contact-grid">
-        <a class="contact-card reveal" href="mailto:vinnytribianni@gmail.com?subject=Rise%20bug%20report&body=What%20happened%3A%0A%0AWhat%20I%20expected%20instead%3A%0A%0APhone%20%26%20iOS%20version%3A">
+        <a class="contact-card reveal" href="mailto:support@rise-alarm.app?subject=Rise%20bug%20report&body=What%20happened%3A%0A%0AWhat%20I%20expected%20instead%3A%0A%0APhone%20%26%20iOS%20version%3A">
           <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
           <h2>Report a bug</h2>
           <p>An alarm that didn't ring, a lock that didn't lift, a crash — tell us what happened and what you expected instead.</p>
           <span class="contact-link">Email a bug report →</span>
         </a>
-        <a class="contact-card reveal" href="mailto:vinnytribianni@gmail.com?subject=Rise%20question">
+        <a class="contact-card reveal" href="mailto:support@rise-alarm.app?subject=Rise%20question">
           <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></div>
           <h2>Ask a question</h2>
           <p>Not sure how something works, or want to see a feature that isn't there yet? Ask away.</p>
@@ -236,6 +243,15 @@
         </a>
       </div>
       <p class="contact-note reveal">Looking for a quick answer instead? Check the <a href="/">FAQ</a>.</p>
+    </div>
+  </section>
+  <section aria-label="Support help">
+    <div class="wrap support-details">
+        <div class="support-topic"><h2>An alarm did not ring or stop as expected</h2><p>Check Rise's alarm settings and AlarmKit permission in iOS Settings. Confirm that the alarm was enabled and that the phone had power. Report the approximate time, whether the phone was locked or the app was closed, and the task and sound you selected. Use an independent backup when timing is important.</p></div>
+        <div class="support-topic"><h2>Manage, cancel, or restore a subscription</h2><p>Open Rise's Manage subscription button or <a href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>. Use Restore purchases in Rise if a purchase is missing. Signing out, deleting the app, or deleting your Rise account does not cancel an App Store subscription. For a refund request, use <a href="https://reportaproblem.apple.com/">Apple's refund service</a>.</p></div>
+        <div class="support-topic"><h2>Sign-in and password help</h2><p>For an email account, use Forgot password on Rise's sign-in page. Check the email address and spam folder if a confirmation or recovery message has not arrived. For Apple or Google sign-in, manage that provider's password through its own account settings. Support will never need your password or a verification code.</p></div>
+        <div class="support-topic"><h2>Optional photo checks or permissions</h2><p>You can decline optional AI photo processing and use a typing challenge. Change AI-photo consent in Rise Settings and device permissions in iOS Settings. The <a href="/privacy">Privacy Policy</a> explains the providers and retention involved.</p></div>
+        <div class="support-topic"><h2>Delete an account or make a privacy request</h2><p>Use <strong>Rise → Settings → Delete account</strong>. Manage an ongoing Apple subscription separately. If you cannot access your account, or want to request access, correction, or deletion of your information, <a href="mailto:support@rise-alarm.app?subject=Rise%20privacy%20request">email a privacy request</a>. We may need to verify that the account belongs to you.</p></div>
     </div>
   </section>
 </main>
@@ -256,7 +272,7 @@
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
       </nav>
-      <a href="/" class="btn btn-ghost btn-sm">Download</a>
+      <a href="/" class="btn btn-ghost btn-sm">Coming soon</a>
     </div>
     <p class="foot-copy">© <span id="year"></span> Rise. Built for people who've promised themselves "just five more minutes" one too many times.</p>
   </div>
