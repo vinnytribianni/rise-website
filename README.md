@@ -20,6 +20,6 @@ python3 -m http.server 8080
 
 Static hosting only (Vercel, Netlify, GitHub Pages, S3 — anything that serves plain files). No build command needed; the publish directory is the repo root.
 
-The public release-preparation version uses “Coming soon” instead of a nonworking App Store link. Rise's App Store Connect ID is `6825177430`, but its listing is not yet public. Enable a real download link only after the listing is live; do not promise a free trial unless the available StoreKit offer actually includes one.
+Rise is available on the [App Store](https://apps.apple.com/us/app/rise-wake-up-alarm/id6825177430).
 
 The privacy/terms/support pages reflect the matching release-hardening implementation in the app repository. Publish them together with the corresponding app/backend rollout: the privacy policy's private-avatar and consent descriptions assume those reviewed changes are active. Review the actual provider and account configuration before publishing. This local preparation does not deploy the website or change DNS.
