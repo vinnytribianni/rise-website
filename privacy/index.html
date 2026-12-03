@@ -1,147 +1,20 @@
-<meta charset="utf-8">
-<title>Rise Privacy Policy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="/mascot/logo-mark.png">
-<meta name="description" content="Privacy Policy for the Rise app.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rise">
-<meta property="og:title" content="Rise — Privacy Policy">
-<meta property="og:description" content="Privacy Policy for the Rise app.">
-<meta property="og:url" content="https://rise-alarm.app/privacy">
-<meta property="og:image" content="https://rise-alarm.app/mascot/og-preview.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rise — Privacy Policy">
-<meta name="twitter:description" content="Privacy Policy for the Rise app.">
-<meta name="twitter:image" content="https://rise-alarm.app/mascot/og-preview.png">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Manrope:wght@400;500;600;700&display=swap');
-
-  :root{
-    --cream:#FBF0E1; --cream2:#FFFDF9;
-    --ink:#2B2118; --ink-soft:#6B5D4F; --ink-faint:#9C8C7B;
-    --border-light:rgba(43,33,24,0.08);
-    --orange:#E8622C; --orange-dark:#C94F1E; --orange-soft:#FBDCC9;
-    --success:#6FA37A;
-
-    --dark-bg:#1C1B1E; --dark-card:#29282D; --dark-card2:#323136;
-    --dark-text:#F5E9DA; --dark-text-soft:#B7A996; --dark-text-faint:#7C7369;
-    --border-dark:rgba(245,233,218,0.10);
-
-    --bg:var(--cream); --surface:var(--cream2); --surface-raised:#fff;
-    --text:var(--ink); --text-soft:var(--ink-soft); --text-faint:var(--ink-faint);
-    --border:var(--border-light);
-    --accent:var(--orange); --accent-dark:var(--orange-dark); --accent-soft:var(--orange-soft);
-
-    font-size: 16px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:var(--dark-bg); --surface:var(--dark-card); --surface-raised:var(--dark-card2);
-      --text:var(--dark-text); --text-soft:var(--dark-text-soft); --text-faint:var(--dark-text-faint);
-      --border:var(--border-dark); --accent-soft:rgba(232,98,44,0.22);
-    }
-  }
-  :root[data-theme="dark"]{
-    --bg:var(--dark-bg); --surface:var(--dark-card); --surface-raised:var(--dark-card2);
-    --text:var(--dark-text); --text-soft:var(--dark-text-soft); --text-faint:var(--dark-text-faint);
-    --border:var(--border-dark); --accent-soft:rgba(232,98,44,0.22);
-  }
-
-  *,*::before,*::after{ box-sizing:border-box; }
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:'Manrope',ui-sans-serif,system-ui,-apple-system,sans-serif;
-    font-size:1rem; line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2{ font-family:'Nunito',ui-rounded,'Segoe UI',sans-serif; font-weight:800; letter-spacing:-0.01em; text-wrap:balance; margin:0; }
-  p,ul,ol{ margin:0; }
-  a{ color:var(--accent-dark); font-weight:700; }
-  img{ max-width:100%; display:block; }
-  ul,ol{ list-style:none; }
-
-  .wrap{ max-width:760px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .wrap{ padding-inline:32px; } }
-
-  header{
-    position:sticky; top:env(safe-area-inset-top,0px); z-index:50;
-    background:color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    border-bottom:1px solid transparent; transition:border-color .25s ease;
-  }
-  header.scrolled{ border-bottom-color:var(--border); }
-  .nav{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:14px; max-width:1120px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .nav{ padding-inline:32px; } }
-  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .brand img{ width:34px; height:34px; object-fit:contain; }
-  .brand-word{ font-family:'Nunito',sans-serif; font-weight:800; font-size:1.2rem; color:var(--accent); }
-  .btn{
-    display:inline-flex; align-items:center; justify-content:center; gap:8px;
-    border-radius:999px; font-weight:700; font-size:0.85rem; text-decoration:none;
-    padding:9px 16px; border:1px solid var(--border); color:var(--text); background:transparent;
-    transition:border-color .15s ease, color .15s ease;
-  }
-  .btn:hover{ border-color:var(--accent); color:var(--accent); }
-
-  main{ padding-block:48px 80px; }
-  .doc-header{ margin-bottom:36px; }
-  .doc-header h1{ font-size:clamp(1.8rem, 5vw, 2.4rem); margin-bottom:8px; }
-  .doc-header p{ color:var(--text-faint); font-size:0.9rem; }
-
-  section{ margin-top:32px; }
-  section h2{ font-size:1.15rem; margin-bottom:10px; }
-  section p, section li{ color:var(--text-soft); font-size:0.95rem; }
-  section p + p{ margin-top:10px; }
-  section ul{ margin-top:10px; display:flex; flex-direction:column; gap:8px; }
-  section li{ padding-left:20px; position:relative; }
-  section li::before{ content:'—'; position:absolute; left:0; color:var(--text-faint); }
-
-  .callout{
-    margin-top:32px; padding:18px 20px; border-radius:16px; background:var(--surface-raised);
-    border:1px solid var(--border);
-  }
-  .callout p{ color:var(--text-soft); font-size:0.9rem; }
-
-  footer{ padding-block:36px; border-top:1px solid var(--border); }
-  .foot-grid{ display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; max-width:1120px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .foot-grid{ padding-inline:32px; } }
-  .foot-brand{ display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .foot-brand img{ width:28px; height:28px; }
-  .foot-brand span{ font-family:'Nunito',sans-serif; font-weight:800; color:var(--accent); }
-  .foot-links{ display:flex; gap:18px; flex-wrap:wrap; }
-  .foot-links a{ font-size:0.85rem; color:var(--text-soft); text-decoration:none; font-weight:600; }
-  .foot-links a:hover{ color:var(--accent); }
-</style>
-
-<header id="site-header">
-  <div class="nav">
-    <a href="/" class="brand">
-      <img src="/mascot/logo-mark.png" alt="" />
-      <span class="brand-word">rise</span>
-    </a>
-    <a href="/" class="btn">← Back to Rise</a>
-  </div>
-</header>
-
-<main id="main">
-  <div class="wrap">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Rise — Privacy Policy</title><meta name="description" content="Privacy Policy for Rise."><link rel="icon" href="/mascot/logo-mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/documents.css"></head><body class="document-page"><a class="skip" href="#main">Skip to content</a><header><nav class="nav wrap" aria-label="Main navigation"><a href="/" class="brand" aria-label="Rise home"><img src="/assets/rise-logo.png" width="144" height="59" alt="rise"></a><div class="nav-links"><a href="/#wake">Wake up</a><a href="/#focus">Anti-scroll</a><a href="/#rest">Wind down</a><a href="/#faq">FAQ</a><a href="/contact/">Contact</a></div><a class="button small" href="https://apps.apple.com/us/app/rise-wake-up-alarm/id6825177430">Get Rise</a></nav><nav class="mobile-links wrap" aria-label="More navigation"><a href="/#wake">Wake up</a><a href="/#focus">Anti-scroll</a><a href="/#rest">Wind down</a><a href="/#faq">FAQ</a><a href="/contact/">Contact</a></nav></header><main id="main" class="document-main">
+  <div class="document-wrap">
     <div class="doc-header">
       <h1>Privacy Policy</h1>
-      <p>Last updated October 21, 2026</p>
+      <p>Last updated December 3, 2026</p>
     </div>
 
     <section>
-      <p>Rise helps you build a wake-up and wind-down routine. This policy explains how the Rise app handles information, including information processed by the providers that operate its features. Contact the developer through <a href="/contact">Rise Support</a> or <a href="mailto:support@rise-alarm.app">support@rise-alarm.app</a> with privacy questions or requests.</p>
+      <p>This policy explains how Rise and its service providers handle your information. For questions or privacy requests, email <a href="mailto:support@rise-alarm.app">support@rise-alarm.app</a>.</p>
     </section>
 
     <section>
-      <h2>Account and profile information</h2><p>Rise uses Supabase to authenticate your account and store your app data. Email accounts use your email address and password. If you choose Sign in with Apple or Google, those providers authenticate you and supply the account identifier and profile details you authorize, such as your name and email address. Rise does not receive your Apple or Google password. We store your account identifier and the name, avatar, or profile photo you choose to provide.</p>
+      <h2>Account and profile information</h2><p>Apple or Google authenticates your sign-in and shares the account identifier and profile details you authorize, such as your name and email. Rise never receives your Apple or Google password. Supabase stores your account and the profile information you provide.</p>
     </section>
 
     <section>
-      <h2>Your routines and app content</h2><p>Rise stores your alarms, task choices, checklists, settings, quiz answers, and wake-up history so you can use the app across sessions and see your progress. This information is associated with your account. It may include your intended wake and sleep times, answers about snoozing and scrolling, and apps you identify as distracting. These are your answers and settings, rather than a record of everything you do on your phone.</p>
+      <h2>Your routines and app content</h2><p>Rise stores your alarms, tasks, checklists, settings, onboarding answers, and wake-up history with your account. This includes the sleep times and distracting apps you tell us about—not a record of everything you do on your phone.</p>
     </section>
 
     <section>
@@ -149,7 +22,7 @@
     </section>
 
     <section>
-      <h2>Profile photos</h2><p>A profile photo you choose is uploaded to private Supabase storage and linked to your account. Rise uses temporary signed links to display it. Do not share those links: someone with an unexpired link may be able to view that image. Profile photos are separate from optional AI task photos.</p>
+      <h2>Profile photos</h2><p>Your optional profile photo is stored privately in Supabase and displayed using temporary signed links. Anyone with an unexpired link may be able to view it. Profile photos are separate from AI task photos.</p>
     </section>
 
     <section>
@@ -184,26 +57,4 @@
       <h2>Children and changes</h2><p>Rise is not directed at children under 13, and we do not knowingly collect information from them. Contact us if you believe a child has provided personal information improperly. We will update this policy when our practices change and update the date above; material changes will be communicated when required.</p>
     </section>
   </div>
-</main>
-
-<footer>
-  <div class="foot-grid">
-    <a href="/" class="foot-brand">
-      <img src="/mascot/logo-mark.png" alt="" />
-      <span>rise</span>
-    </a>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="/terms">Terms of Use</a>
-      <a href="/contact">Contact</a>
-    </nav>
-  </div>
-</footer>
-
-<script>
-  (function(){
-    var header = document.getElementById('site-header');
-    var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 4); };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  })();
-</script>
+</main><div class="document-hills" aria-hidden="true"><i></i><i></i><i></i></div><footer class="wrap"><a class="brand" href="/" aria-label="Rise home"><img src="/assets/rise-logo.png" alt="rise" width="144" height="59" loading="lazy"></a><div><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></div><small class="footer-note">© <span id="year">2026</span> Rise. Built for people who've promised themselves &quot;just five more minutes&quot; one too many times.</small></footer></body></html>

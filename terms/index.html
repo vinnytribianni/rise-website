@@ -1,135 +1,8 @@
-<meta charset="utf-8">
-<title>Rise Terms of Use</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="/mascot/logo-mark.png">
-<meta name="description" content="Terms of Use for the Rise app.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rise">
-<meta property="og:title" content="Rise — Terms of Use">
-<meta property="og:description" content="Terms of Use for the Rise app.">
-<meta property="og:url" content="https://rise-alarm.app/terms">
-<meta property="og:image" content="https://rise-alarm.app/mascot/og-preview.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rise — Terms of Use">
-<meta name="twitter:description" content="Terms of Use for the Rise app.">
-<meta name="twitter:image" content="https://rise-alarm.app/mascot/og-preview.png">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Manrope:wght@400;500;600;700&display=swap');
-
-  :root{
-    --cream:#FBF0E1; --cream2:#FFFDF9;
-    --ink:#2B2118; --ink-soft:#6B5D4F; --ink-faint:#9C8C7B;
-    --border-light:rgba(43,33,24,0.08);
-    --orange:#E8622C; --orange-dark:#C94F1E; --orange-soft:#FBDCC9;
-    --success:#6FA37A;
-
-    --dark-bg:#1C1B1E; --dark-card:#29282D; --dark-card2:#323136;
-    --dark-text:#F5E9DA; --dark-text-soft:#B7A996; --dark-text-faint:#7C7369;
-    --border-dark:rgba(245,233,218,0.10);
-
-    --bg:var(--cream); --surface:var(--cream2); --surface-raised:#fff;
-    --text:var(--ink); --text-soft:var(--ink-soft); --text-faint:var(--ink-faint);
-    --border:var(--border-light);
-    --accent:var(--orange); --accent-dark:var(--orange-dark); --accent-soft:var(--orange-soft);
-
-    font-size: 16px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:var(--dark-bg); --surface:var(--dark-card); --surface-raised:var(--dark-card2);
-      --text:var(--dark-text); --text-soft:var(--dark-text-soft); --text-faint:var(--dark-text-faint);
-      --border:var(--border-dark); --accent-soft:rgba(232,98,44,0.22);
-    }
-  }
-  :root[data-theme="dark"]{
-    --bg:var(--dark-bg); --surface:var(--dark-card); --surface-raised:var(--dark-card2);
-    --text:var(--dark-text); --text-soft:var(--dark-text-soft); --text-faint:var(--dark-text-faint);
-    --border:var(--border-dark); --accent-soft:rgba(232,98,44,0.22);
-  }
-
-  *,*::before,*::after{ box-sizing:border-box; }
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:'Manrope',ui-sans-serif,system-ui,-apple-system,sans-serif;
-    font-size:1rem; line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2{ font-family:'Nunito',ui-rounded,'Segoe UI',sans-serif; font-weight:800; letter-spacing:-0.01em; text-wrap:balance; margin:0; }
-  p,ul,ol{ margin:0; }
-  a{ color:var(--accent-dark); font-weight:700; }
-  img{ max-width:100%; display:block; }
-  ul,ol{ list-style:none; }
-
-  .wrap{ max-width:760px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .wrap{ padding-inline:32px; } }
-
-  header{
-    position:sticky; top:env(safe-area-inset-top,0px); z-index:50;
-    background:color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    border-bottom:1px solid transparent; transition:border-color .25s ease;
-  }
-  header.scrolled{ border-bottom-color:var(--border); }
-  .nav{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:14px; max-width:1120px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .nav{ padding-inline:32px; } }
-  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .brand img{ width:34px; height:34px; object-fit:contain; }
-  .brand-word{ font-family:'Nunito',sans-serif; font-weight:800; font-size:1.2rem; color:var(--accent); }
-  .btn{
-    display:inline-flex; align-items:center; justify-content:center; gap:8px;
-    border-radius:999px; font-weight:700; font-size:0.85rem; text-decoration:none;
-    padding:9px 16px; border:1px solid var(--border); color:var(--text); background:transparent;
-    transition:border-color .15s ease, color .15s ease;
-  }
-  .btn:hover{ border-color:var(--accent); color:var(--accent); }
-
-  main{ padding-block:48px 80px; }
-  .doc-header{ margin-bottom:36px; }
-  .doc-header h1{ font-size:clamp(1.8rem, 5vw, 2.4rem); margin-bottom:8px; }
-  .doc-header p{ color:var(--text-faint); font-size:0.9rem; }
-
-  section{ margin-top:32px; }
-  section h2{ font-size:1.15rem; margin-bottom:10px; }
-  section p, section li{ color:var(--text-soft); font-size:0.95rem; }
-  section p + p{ margin-top:10px; }
-  section ul{ margin-top:10px; display:flex; flex-direction:column; gap:8px; }
-  section li{ padding-left:20px; position:relative; }
-  section li::before{ content:'—'; position:absolute; left:0; color:var(--text-faint); }
-
-  .callout{
-    margin-top:32px; padding:18px 20px; border-radius:16px; background:var(--surface-raised);
-    border:1px solid var(--border);
-  }
-  .callout p{ color:var(--text-soft); font-size:0.9rem; }
-
-  footer{ padding-block:36px; border-top:1px solid var(--border); }
-  .foot-grid{ display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; max-width:1120px; margin-inline:auto; padding-inline:20px; }
-  @media (min-width:640px){ .foot-grid{ padding-inline:32px; } }
-  .foot-brand{ display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .foot-brand img{ width:28px; height:28px; }
-  .foot-brand span{ font-family:'Nunito',sans-serif; font-weight:800; color:var(--accent); }
-  .foot-links{ display:flex; gap:18px; flex-wrap:wrap; }
-  .foot-links a{ font-size:0.85rem; color:var(--text-soft); text-decoration:none; font-weight:600; }
-  .foot-links a:hover{ color:var(--accent); }
-</style>
-
-<header id="site-header">
-  <div class="nav">
-    <a href="/" class="brand">
-      <img src="/mascot/logo-mark.png" alt="" />
-      <span class="brand-word">rise</span>
-    </a>
-    <a href="/" class="btn">← Back to Rise</a>
-  </div>
-</header>
-
-<main id="main">
-  <div class="wrap">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Rise — Terms of Use</title><meta name="description" content="Terms of Use for Rise."><link rel="icon" href="/mascot/logo-mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/documents.css"></head><body class="document-page"><a class="skip" href="#main">Skip to content</a><header><nav class="nav wrap" aria-label="Main navigation"><a href="/" class="brand" aria-label="Rise home"><img src="/assets/rise-logo.png" width="144" height="59" alt="rise"></a><div class="nav-links"><a href="/#wake">Wake up</a><a href="/#focus">Anti-scroll</a><a href="/#rest">Wind down</a><a href="/#faq">FAQ</a><a href="/contact/">Contact</a></div><a class="button small" href="https://apps.apple.com/us/app/rise-wake-up-alarm/id6825177430">Get Rise</a></nav><nav class="mobile-links wrap" aria-label="More navigation"><a href="/#wake">Wake up</a><a href="/#focus">Anti-scroll</a><a href="/#rest">Wind down</a><a href="/#faq">FAQ</a><a href="/contact/">Contact</a></nav></header><main id="main" class="document-main">
+  <div class="document-wrap">
     <div class="doc-header">
       <h1>Terms of Use</h1>
-      <p>Last updated October 21, 2026</p>
+      <p>Last updated December 3, 2026</p>
     </div>
 
     <section>
@@ -141,7 +14,7 @@
     </section>
 
     <section>
-      <h2>Subscriptions and billing</h2><p>Paid access is offered through auto-renewable App Store subscriptions. The app shows each available plan's duration and current localized price before purchase. Apple charges your Apple Account when you confirm a purchase. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends, subject to Apple's applicable terms. Apple may charge for renewal within the 24 hours before that period ends.</p><p>You can review, change, or cancel a plan in <a href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>, also accessible from Rise's Manage subscription button. Uninstalling Rise, signing out, or deleting your Rise account does not cancel a subscription. After cancellation, access generally continues for the remainder of the paid period unless Apple processes a refund or otherwise changes the transaction.</p><p>If a trial or promotional offer is available, its eligibility, duration, and subsequent price are shown before purchase. It may renew into a paid subscription unless cancelled on time. Any unused trial portion may be forfeited when you buy a subscription, where applicable. No trial is promised unless it is shown for your account. Price changes and notices follow Apple's rules and applicable law. Request App Store refunds through <a href="https://reportaproblem.apple.com/">Apple's refund service</a>; mandatory refund rights are unaffected.</p><p>Use Restore purchases if an existing App Store purchase is not reflected in Rise. Purchases are verified through Apple and RevenueCat. Contact support if restoration fails, without sending your payment-card information or password.</p>
+      <h2>Subscriptions and billing</h2><p>Rise offers auto-renewing App Store subscriptions. Plan duration and local pricing appear before purchase. Apple bills your Apple Account after confirmation. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends, subject to Apple's applicable terms. Apple may charge for renewal within the 24 hours before that period ends.</p><p>You can review, change, or cancel a plan in <a href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>, also accessible from Rise's Manage subscription button. Uninstalling Rise, signing out, or deleting your Rise account does not cancel a subscription. After cancellation, access generally continues for the remainder of the paid period unless Apple processes a refund or otherwise changes the transaction.</p><p>If a trial or promotional offer is available, its eligibility, duration, and subsequent price are shown before purchase. It may renew into a paid subscription unless cancelled on time. Any unused trial portion may be forfeited when you buy a subscription, where applicable. No trial is promised unless it is shown for your account. Price changes and notices follow Apple's rules and applicable law. Request App Store refunds through <a href="https://reportaproblem.apple.com/">Apple's refund service</a>; mandatory refund rights are unaffected.</p><p>Use Restore purchases if an existing App Store purchase is not reflected in Rise. Purchases are verified through Apple and RevenueCat. Contact support if restoration fails, without sending your payment-card information or password.</p>
     </section>
 
     <section>
@@ -161,33 +34,11 @@
     </section>
 
     <section>
-      <h2>Responsibility and consumer rights</h2><p>We aim to provide a useful, reliable service. To the extent permitted by law, the service is provided as available, and the license's applicable warranty and responsibility terms apply. Nothing in these terms excludes rights, warranties, remedies, or liability that cannot lawfully be excluded.</p>
+      <h2>Responsibility and consumer rights</h2><p>To the extent permitted by law, the service is provided as available, and the license's applicable warranty and responsibility terms apply. Nothing in these terms excludes rights, warranties, remedies, or liability that cannot lawfully be excluded.</p>
     </section>
 
     <section>
-      <h2>Contact</h2><p>Questions or problems can be sent through <a href="/contact">Rise Support</a> or to <a href="mailto:support@rise-alarm.app">support@rise-alarm.app</a>.</p>
+      <h2>Contact</h2><p>Questions? Contact <a href="mailto:support@rise-alarm.app">support@rise-alarm.app</a>.</p>
     </section>
   </div>
-</main>
-
-<footer>
-  <div class="foot-grid">
-    <a href="/" class="foot-brand">
-      <img src="/mascot/logo-mark.png" alt="" />
-      <span>rise</span>
-    </a>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/contact">Contact</a>
-    </nav>
-  </div>
-</footer>
-
-<script>
-  (function(){
-    var header = document.getElementById('site-header');
-    var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 4); };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  })();
-</script>
+</main><div class="document-hills" aria-hidden="true"><i></i><i></i><i></i></div><footer class="wrap"><a class="brand" href="/" aria-label="Rise home"><img src="/assets/rise-logo.png" alt="rise" width="144" height="59" loading="lazy"></a><div><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></div><small class="footer-note">© <span id="year">2026</span> Rise. Built for people who've promised themselves &quot;just five more minutes&quot; one too many times.</small></footer></body></html>
